@@ -39,7 +39,7 @@ classifiers = [
     "Topic :: Software Development :: Libraries :: Python Modules",
 ]
 dependencies = [
-    "mcp==2.3.0",
+    "mcp==2.4.0",
 ]
 
 [project.urls]
@@ -55,10 +55,10 @@ omniverse-mcp = "omniverse_mcp.server:main"
 dev = [
     "basedpyright==1.40.2",
     "coverage==7.18.0",
-    "import-linter==2.17",
+    "import-linter==2.18",
     "numpy==2.4.6",
     "pytest==9.2.0",
-    "ruff==0.17.7",
+    "ruff==0.17.8",
     "types-usd==24.5.2",
     "usd-core==26.11",
 ]
